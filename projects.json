@@ -1,7 +1,16 @@
 {
   "site": "radrebeldeveloper.com",
-  "generated": "2026-12-11T22:34:18.333Z",
+  "generated": "2026-12-12T21:10:38.446Z",
   "projects": [
+    {
+      "slug": "ache",
+      "host": "ache.radrebeldeveloper.com",
+      "name": "ache",
+      "tagline": "demand finder",
+      "category": "chrome-extension",
+      "icon": "icons/ache.982a3428.png",
+      "status": "live"
+    },
     {
       "slug": "ai-support-agent",
       "host": "github.com/RadRebelSam/ai-support-agent",
@@ -45,6 +54,33 @@
       "tagline": "awesome lists that maintain themselves",
       "category": "misc",
       "icon": "icons/awesomex.8634426d.svg",
+      "status": "live"
+    },
+    {
+      "slug": "bouncer",
+      "host": "bouncer.radrebeldeveloper.com",
+      "name": "bouncer",
+      "tagline": "reading triage",
+      "category": "chrome-extension",
+      "icon": "icons/bouncer.ea658d5e.png",
+      "status": "live"
+    },
+    {
+      "slug": "catch",
+      "host": "catch.radrebeldeveloper.com",
+      "name": "catch",
+      "tagline": "pricing page and terms check",
+      "category": "chrome-extension",
+      "icon": "icons/catch.53d01ae2.png",
+      "status": "live"
+    },
+    {
+      "slug": "decoder",
+      "host": "decoder.radrebeldeveloper.com",
+      "name": "decoder",
+      "tagline": "what social posts really mean",
+      "category": "chrome-extension",
+      "icon": "icons/decoder.4102b8f5.png",
       "status": "live"
     },
     {
@@ -102,6 +138,69 @@
       "status": "live"
     },
     {
+      "slug": "radrebeldeveloper",
+      "host": "radrebeldeveloper.com",
+      "name": "radrebeldeveloper.com",
+      "tagline": "everything I've shipped, in one place",
+      "category": "site",
+      "icon": "icons/radrebeldeveloper.d3ed4b5a.png",
+      "status": "live"
+    },
+    {
+      "slug": "radrebelmarketing",
+      "host": "radrebelmarketing.com",
+      "name": "radrebelmarketing.com",
+      "tagline": "Clear marketing, planned and shipped",
+      "category": "site",
+      "icon": "icons/radrebelmarketing.e488c902.png",
+      "status": "live"
+    },
+    {
+      "slug": "radrebelsam",
+      "host": "radrebelsam.com",
+      "name": "radrebelsam.com",
+      "tagline": "The lab behind Rad Rebel",
+      "category": "site",
+      "icon": "icons/radrebelsam.a81eb1a7.png",
+      "status": "live"
+    },
+    {
+      "slug": "reposcout",
+      "host": "reposcout.radrebeldeveloper.com",
+      "name": "reposcout",
+      "tagline": "what to do with this repo",
+      "category": "chrome-extension",
+      "icon": "icons/reposcout.94db9dd4.png",
+      "status": "live"
+    },
+    {
+      "slug": "rewordly",
+      "host": "rewordly.radrebeldeveloper.com",
+      "name": "rewordly",
+      "tagline": "swap words on any page",
+      "category": "chrome-extension",
+      "icon": "icons/rewordly.86720efb.png",
+      "status": "live"
+    },
+    {
+      "slug": "ricksanchez",
+      "host": "ricksanchez.radrebeldeveloper.com",
+      "name": "ricksanchez",
+      "tagline": "Rick and Morty season hub",
+      "category": "site",
+      "icon": "icons/ricksanchez.9c8bd75e.png",
+      "status": "live"
+    },
+    {
+      "slug": "sift",
+      "host": "sift.radrebeldeveloper.com",
+      "name": "sift",
+      "tagline": "comment triage",
+      "category": "chrome-extension",
+      "icon": "icons/sift.adda5eb3.png",
+      "status": "live"
+    },
+    {
       "slug": "sora-watermark",
       "host": "github.com/RadRebelSam/sora-watermark",
       "name": "sora-watermark",
@@ -117,6 +216,15 @@
       "tagline": "the structure behind great podcasts",
       "category": "misc",
       "icon": "icons/github.1bedd6a1.png",
+      "status": "live"
+    },
+    {
+      "slug": "swipe",
+      "host": "swipe.radrebeldeveloper.com",
+      "name": "swipe",
+      "tagline": "swipe file that judges what you save",
+      "category": "chrome-extension",
+      "icon": "icons/swipe.66b38f0d.png",
       "status": "live"
     },
     {
@@ -147,31 +255,13 @@
       "status": "live"
     },
     {
-      "slug": "ache",
-      "host": "ache.radrebeldeveloper.com",
-      "name": "ache",
-      "tagline": "Not live yet.",
+      "slug": "worth",
+      "host": "worth.radrebeldeveloper.com",
+      "name": "worth",
+      "tagline": "job and event checker",
       "category": "chrome-extension",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "bouncer",
-      "host": "bouncer.radrebeldeveloper.com",
-      "name": "bouncer",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "catch",
-      "host": "catch.radrebeldeveloper.com",
-      "name": "catch",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
-      "icon": "",
-      "status": "building"
+      "icon": "icons/worth.b194affd.png",
+      "status": "live"
     },
     {
       "slug": "clawconnected-com",
@@ -188,15 +278,6 @@
       "name": "cottinaceramics.com",
       "tagline": "",
       "category": "site",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "decoder",
-      "host": "decoder.radrebeldeveloper.com",
-      "name": "decoder",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
       "icon": "",
       "status": "building"
     },
@@ -300,60 +381,6 @@
       "status": "building"
     },
     {
-      "slug": "radrebeldeveloper",
-      "host": "radrebeldeveloper.com",
-      "name": "radrebeldeveloper.com",
-      "tagline": "everything I've shipped, in one place",
-      "category": "site",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "radrebelmarketing",
-      "host": "radrebelmarketing.com",
-      "name": "radrebelmarketing.com",
-      "tagline": "Not live yet.",
-      "category": "site",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "radrebelsam",
-      "host": "radrebelsam.com",
-      "name": "radrebelsam.com",
-      "tagline": "Not live yet.",
-      "category": "site",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "reposcout",
-      "host": "reposcout.radrebeldeveloper.com",
-      "name": "reposcout",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "rewordly",
-      "host": "rewordly.radrebeldeveloper.com",
-      "name": "rewordly",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "ricksanchez",
-      "host": "ricksanchez.radrebeldeveloper.com",
-      "name": "ricksanchez",
-      "tagline": "Rick and Morty season hub",
-      "category": "site",
-      "icon": "",
-      "status": "building"
-    },
-    {
       "slug": "secondthought",
       "host": "",
       "name": "secondthought",
@@ -368,24 +395,6 @@
       "name": "sharethismemory.com",
       "tagline": "",
       "category": "site",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "sift",
-      "host": "sift.radrebeldeveloper.com",
-      "name": "sift",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "swipe",
-      "host": "swipe.radrebeldeveloper.com",
-      "name": "swipe",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
       "icon": "",
       "status": "building"
     },
@@ -413,15 +422,6 @@
       "name": "verisitesystem.com",
       "tagline": "",
       "category": "site",
-      "icon": "",
-      "status": "building"
-    },
-    {
-      "slug": "worth",
-      "host": "worth.radrebeldeveloper.com",
-      "name": "worth",
-      "tagline": "Not live yet.",
-      "category": "chrome-extension",
       "icon": "",
       "status": "building"
     },
