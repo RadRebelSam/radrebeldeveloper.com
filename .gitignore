@@ -17,3 +17,7 @@ Thumbs.db
 RECOVER.md
 desktop.ini
 brand/business/
+
+# Local-only (2026-12-31): editor cache holds local paths; zip is a manual backup
+.impeccable/
+*.zip
